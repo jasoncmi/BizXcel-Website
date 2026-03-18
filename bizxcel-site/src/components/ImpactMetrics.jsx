@@ -3,10 +3,10 @@ import { TrendingUp, Users, Award, Globe } from 'lucide-react';
 import './ImpactMetrics.css';
 
 const metrics = [
-  { icon: TrendingUp, value: 15, suffix: '+', label: 'Years of Excellence', color: 'var(--accent-primary)' },
+  { icon: TrendingUp, value: 20, suffix: '+', label: 'Years of Excellence', color: 'var(--accent-primary)' },
   { icon: Users, value: 500, suffix: '+', label: 'Projects Delivered', color: 'var(--accent-secondary)' },
-  { icon: Award, value: 98, suffix: '%', label: 'Client Satisfaction', color: 'var(--accent-gold)' },
-  { icon: Globe, value: 50, suffix: '+', label: 'Industries Served', color: 'var(--accent-green)' },
+  { icon: Award, value: 20, suffix: '+', label: 'Years Client Loyalty', color: 'var(--accent-gold)' },
+  { icon: Globe, value: 25, suffix: '+', label: 'Years Consulting', color: 'var(--accent-green)' },
 ];
 
 function Counter({ target, suffix }) {

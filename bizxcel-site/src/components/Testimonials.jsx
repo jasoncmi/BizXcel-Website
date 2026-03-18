@@ -4,52 +4,52 @@ import './Testimonials.css';
 
 const testimonials = [
   {
-    quote: "I've worked with BizXcel several times on different projects over the last 15 years. Every time we've worked together, they were able to achieve and surpass our expectations. They are very professional and knowledgeable technically but they have the ability to tie the technology back to the actual business need.",
-    name: 'Tom Kavouras',
-    title: 'Guardian Capital Group',
-    metric: '15 years of partnership',
+    text: `I've worked with BizXcel several times on different projects over the last 15 years. Every time we've worked together, they were able to achieve and surpass our expectations. They are very professional and knowledgeable technically but they have the ability to tie the technology back to the actual business need. Everyone that I've worked with at BizXcel has been pleasant, attentive and easy to talk to.`,
+    author: 'Tom Kavouras',
+    role: 'Guardian Capital Group',
+    initials: 'TK',
+    metric: '15+ Years Partnership',
   },
   {
-    quote: 'BizXcel developed a custom BI solution that transformed how we view our business data. The dashboards they built give us real-time visibility into every aspect of our operations. Our decision-making speed has improved dramatically.',
-    name: 'Sarah Mitchell',
-    title: 'VP of Operations, Distribution Corp',
-    metric: '60% faster decisions',
+    text: `OMIA hired BizXcel to develop a custom solution that allows for flexibility, agility and ease of use. The BizXcel team understood our needs and delivered a solution that exceeded our expectations, transforming how we analyze and act on our data.`,
+    author: 'OMIA Leadership',
+    role: 'OMIA',
+    initials: 'OM',
+    metric: 'Custom Qlik Solution',
   },
   {
-    quote: 'Their Qlik expertise is unmatched. They took our disconnected data sources and created a unified analytics platform that our entire team could use. The training they provided ensured we were self-sufficient from day one.',
-    name: 'David Chen',
-    title: 'CTO, Manufacturing Solutions Inc.',
-    metric: '3x data utilization',
+    text: `What differentiates BizXcel from other consulting firms is that they treat each client as a true partnership and spend time upfront to deeply understand your organization, goals, challenges, the need for a solution today and in the future.`,
+    author: 'BizXcel Client',
+    role: 'Manufacturing Industry',
+    initials: 'BC',
+    metric: '20+ Year Client Loyalty',
   },
 ];
 
 export default function Testimonials() {
-  const [current, setCurrent] = useState(0);
-
-  const prev = () => setCurrent(current === 0 ? testimonials.length - 1 : current - 1);
-  const next = () => setCurrent(current === testimonials.length - 1 ? 0 : current + 1);
-
-  const t = testimonials[current];
+  const [idx, setIdx] = useState(0);
+  const t = testimonials[idx];
+  const prev = () => setIdx(i => (i === 0 ? testimonials.length - 1 : i - 1));
+  const next = () => setIdx(i => (i + 1) % testimonials.length);
 
   return (
     <section className="testimonials section">
       <div className="container">
         <div className="testimonials__header">
-          <span className="section-label">Client Success Stories</span>
+          <span className="section-label">Client Stories</span>
           <h2 className="section-title">
-            They Truly Care About Helping{' '}
-            <span className="gradient-text">You Succeed</span>
+            Trusted by <span className="gradient-text">Industry Leaders</span>
           </h2>
         </div>
-        <div className="testimonials__card glass-card">
+        <div className="testimonials__card">
           <Quote size={40} className="testimonials__quote-icon" />
-          <blockquote className="testimonials__text">{t.quote}</blockquote>
+          <p className="testimonials__text">{t.text}</p>
           <div className="testimonials__footer">
             <div className="testimonials__author">
-              <div className="testimonials__avatar">{t.name[0]}</div>
+              <div className="testimonials__avatar">{t.initials}</div>
               <div>
-                <strong>{t.name}</strong>
-                <span>{t.title}</span>
+                <strong>{t.author}</strong>
+                <span>{t.role}</span>
               </div>
             </div>
             <div className="testimonials__metric">
@@ -62,9 +62,9 @@ export default function Testimonials() {
               {testimonials.map((_, i) => (
                 <button
                   key={i}
-                  className={`testimonials__dot ${i === current ? 'testimonials__dot--active' : ''}`}
-                  onClick={() => setCurrent(i)}
-                  aria-label={`Testimonial ${i + 1}`}
+                  className={`testimonials__dot ${i === idx ? 'testimonials__dot--active' : ''}`}
+                  onClick={() => setIdx(i)}
+                  aria-label={`Go to testimonial ${i + 1}`}
                 />
               ))}
             </div>

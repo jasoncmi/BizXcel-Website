@@ -37,13 +37,9 @@
   text-decoration: none;
 }
 
-.navbar__logo svg {
-  color: var(--accent-primary);
-}
-
-.navbar__logo sup {
-  font-size: 0.6em;
-  color: var(--accent-gold);
+.navbar__logo-img {
+  height: 32px;
+  width: auto;
 }
 
 .navbar__links {

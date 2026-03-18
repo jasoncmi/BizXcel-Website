@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { BarChart3, Mail, MapPin, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import './Footer.css';
 
 const links = {
@@ -27,16 +27,16 @@ export default function Footer() {
         <div className="footer__grid">
           <div className="footer__brand">
             <Link to="/" className="footer__logo">
-              <BarChart3 size={24} />
-              <span>BizXcel<sup>™</sup></span>
+              <img src="/bizxcel-logo.png" alt="BizXcel™" className="footer__logo-img" />
             </Link>
             <p className="footer__desc">
               We're obsessed with finding solutions to the most complex data challenges to help improve business outcomes.
             </p>
             <div className="footer__contact-items">
               <a href="mailto:info@bizxcel.com"><Mail size={16} /> info@bizxcel.com</a>
-              <a href="tel:+1234567890"><Phone size={16} /> (555) 123-4567</a>
-              <span><MapPin size={16} /> United States</span>
+              <a href="tel:+16133422200"><Phone size={16} /> 1-613-342-2200</a>
+              <a href="tel:+18669052228"><Phone size={16} /> Toll-Free: 1-866-905-2228</a>
+              <span><MapPin size={16} /> Brockville, ON &amp; East Syracuse, NY</span>
             </div>
           </div>
           {Object.entries(links).map(([title, items]) => (
@@ -63,8 +63,8 @@ export default function Footer() {
         <div className="footer__bottom">
           <p>&copy; {new Date().getFullYear()} BizXcel™. All rights reserved.</p>
           <div className="footer__badges">
-            <span className="footer__badge">Qlik Partner</span>
-            <span className="footer__badge">Epicor Partner</span>
+            <span className="footer__badge">Qlik Partner Since 2009</span>
+            <span className="footer__badge">Qalyptus Partner</span>
           </div>
         </div>
       </div>

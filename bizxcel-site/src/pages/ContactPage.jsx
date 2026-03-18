@@ -51,12 +51,14 @@ export default function ContactPage() {
                 <label htmlFor="interest">Area of Interest</label>
                 <select id="interest">
                   <option value="">Select a service...</option>
-                  <option>Custom BI Development</option>
+                  <option>Custom Development</option>
                   <option>AI & Data Science</option>
                   <option>Qlik Administration</option>
                   <option>Automated Reporting</option>
                   <option>Expert Consulting</option>
                   <option>Training Services</option>
+                  <option>Data Blending</option>
+                  <option>Custom Programming</option>
                   <option>Other</option>
                 </select>
               </div>
@@ -72,8 +74,29 @@ export default function ContactPage() {
 
           <div className="contact-page__info">
             <div className="glass-card contact-page__info-card">
-              <h3>Contact Information</h3>
+              <h3>Head Office — Canada</h3>
               <div className="contact-page__info-items">
+                <div className="contact-page__info-item">
+                  <MapPin size={20} />
+                  <div>
+                    <strong>Address</strong>
+                    <span>820 Stewart Blvd, P.O Box 74<br />Brockville, ON K6V 5T7</span>
+                  </div>
+                </div>
+                <div className="contact-page__info-item">
+                  <Phone size={20} />
+                  <div>
+                    <strong>Phone</strong>
+                    <a href="tel:+16133422200">1-613-342-2200</a>
+                  </div>
+                </div>
+                <div className="contact-page__info-item">
+                  <Phone size={20} />
+                  <div>
+                    <strong>Toll-Free</strong>
+                    <a href="tel:+18669052228">1-866-905-2228</a>
+                  </div>
+                </div>
                 <div className="contact-page__info-item">
                   <Mail size={20} />
                   <div>
@@ -81,18 +104,24 @@ export default function ContactPage() {
                     <a href="mailto:info@bizxcel.com">info@bizxcel.com</a>
                   </div>
                 </div>
-                <div className="contact-page__info-item">
-                  <Phone size={20} />
-                  <div>
-                    <strong>Phone</strong>
-                    <a href="tel:+1234567890">(555) 123-4567</a>
-                  </div>
-                </div>
+              </div>
+            </div>
+
+            <div className="glass-card contact-page__info-card">
+              <h3>New York Office — USA</h3>
+              <div className="contact-page__info-items">
                 <div className="contact-page__info-item">
                   <MapPin size={20} />
                   <div>
                     <strong>Location</strong>
-                    <span>United States</span>
+                    <span>East Syracuse, NY 13057</span>
+                  </div>
+                </div>
+                <div className="contact-page__info-item">
+                  <Phone size={20} />
+                  <div>
+                    <strong>Phone</strong>
+                    <a href="tel:+13159076745">315-907-6745</a>
                   </div>
                 </div>
                 <div className="contact-page__info-item">
@@ -109,7 +138,7 @@ export default function ContactPage() {
               <h3>Our Promise</h3>
               <ul>
                 <li>✓ No sales pressure — just honest advice</li>
-                <li>✓ We'll identify quick wins and long-term strategy</li>
+                <li>✓ We treat each client as a true partnership</li>
                 <li>✓ Consultation is completely free with no obligation</li>
                 <li>✓ You'll speak to a senior consultant, not a sales rep</li>
               </ul>
