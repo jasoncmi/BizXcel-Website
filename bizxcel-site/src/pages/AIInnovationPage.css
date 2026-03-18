@@ -1,0 +1,96 @@
+.ai-page__hero {
+  padding: 140px 0 60px;
+  text-align: center;
+}
+
+.ai-page__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(124, 58, 237, 0.06);
+  border: 1px solid rgba(124, 58, 237, 0.15);
+  border-radius: var(--radius-full);
+  padding: 8px 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-secondary);
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ai-page__section-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.ai-page__usecase {
+  cursor: pointer;
+}
+
+.ai-page__usecase-icon {
+  color: var(--accent-secondary);
+  margin-bottom: 16px;
+}
+
+.ai-page__usecase h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.ai-page__usecase p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.ai-page__framework {
+  background: var(--bg-secondary);
+}
+
+.ai-page__phases {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.ai-page__phase {
+  text-align: center;
+  cursor: pointer;
+}
+
+.ai-page__phase-num {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-secondary);
+  opacity: 0.25;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.ai-page__phase h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.ai-page__phase p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .ai-page__phases {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .ai-page__phases {
+    grid-template-columns: 1fr;
+  }
+}

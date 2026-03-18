@@ -1,0 +1,96 @@
+.industries-page__hero {
+  padding: 140px 0 60px;
+  text-align: center;
+}
+
+.industries-page__industry {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 80px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.industries-page__industry:last-child {
+  border-bottom: none;
+}
+
+.industries-page__icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--i-color) 12%, transparent);
+  color: var(--i-color);
+  margin-bottom: 20px;
+}
+
+.industries-page__content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.industries-page__desc {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.industries-page__challenges-title {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.industries-page__challenges {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.industries-page__challenges li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.industries-page__stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  text-align: center;
+}
+
+.industries-page__stat-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--i-color);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.industries-page__stat-label {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  max-width: 200px;
+}
+
+@media (max-width: 900px) {
+  .industries-page__industry {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .industries-page__stat-card {
+    min-height: 180px;
+  }
+}

@@ -1,0 +1,47 @@
+.metrics {
+  background: var(--bg-secondary);
+}
+
+.metrics__header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.metrics__card {
+  text-align: center;
+  padding: 40px 24px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition);
+  box-shadow: var(--shadow-card);
+}
+
+.metrics__card:hover {
+  border-color: var(--card-color);
+  box-shadow: 0 8px 30px color-mix(in srgb, var(--card-color) 10%, transparent);
+  transform: translateY(-4px);
+}
+
+.metrics__icon {
+  color: var(--card-color);
+  margin-bottom: 16px;
+}
+
+.metrics__value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.metrics__label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
